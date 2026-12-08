@@ -11,6 +11,7 @@ Claude Code skills for Tableau work.
 | `egged-glossary` | Egged business terminology and measurement rules for DWH / Tableau data. |
 | `new-workbook` | Egged's step-by-step wizard for creating a new workbook, dashboard or data app. |
 | `tableau-data-app-preview` | Mock preview of a Tableau data app as a private Claude artifact, one tab per version, before publishing. From laviDrori0702/tableau-data-app-preview. |
+| `doc-align` | Audit CLAUDE.md, wiki, memory and skill reference docs for stale, duplicate or misplaced facts; edits only approved fixes. From laviDrori0702/doc-align. |
 
 ## Install
 
