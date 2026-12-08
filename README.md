@@ -10,6 +10,7 @@ Claude Code skills for Tableau work.
 | `tdsx-describe-fields` | Add field descriptions to a published datasource (download .tdsx, sample via VDS, inject, republish). |
 | `egged-glossary` | Egged business terminology and measurement rules for DWH / Tableau data. |
 | `new-workbook` | Egged's step-by-step wizard for creating a new workbook, dashboard or data app. |
+| `tableau-data-app-preview` | Mock preview of a Tableau data app as a private Claude artifact, one tab per version, before publishing. From laviDrori0702/tableau-data-app-preview. |
 
 ## Install
 
